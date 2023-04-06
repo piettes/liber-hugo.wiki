@@ -5,3 +5,6 @@ Welcome to the liber-hugo wiki!
 ![jp-square](https://user-images.githubusercontent.com/5419714/224745620-7a997e2d-70a2-4f30-ad6e-c83513e8b449.png)
 ![Lorenz-alpha-square](https://user-images.githubusercontent.com/5419714/224745633-42e01326-8b7d-48db-bdb2-7902f60da432.png)
 ![Ulysse-Square-Alpha](https://user-images.githubusercontent.com/5419714/224745642-693f303f-61f4-43f4-8594-f4398761ea09.png)
+![Christianne-Alpha-Square](https://user-images.githubusercontent.com/5419714/230306821-322d8d61-4b4c-4306-8613-2689f244a49d.png)
+![Gaelle-Alpha-Square](https://user-images.githubusercontent.com/5419714/230306862-5470df50-be1a-4607-990b-e57c86f08f4e.png)
+![Adrien-Alpha-Square](https://user-images.githubusercontent.com/5419714/230306877-21e6489f-5ccb-4cfe-8456-e1cb055694d9.png)
