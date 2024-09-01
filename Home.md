@@ -11,3 +11,6 @@ Welcome to the liber-hugo wiki!
 ![picture_me](https://github.com/user-attachments/assets/c76f35c9-ada8-4029-b205-323f5c6fc9e0)
 
 ![4](https://github.com/user-attachments/assets/593cd45f-1413-448c-9b00-6c02b585b425)
+
+![PHOTO YES TICKET](https://github.com/user-attachments/assets/cc6c436c-3d1c-40a6-b79c-9153f7c09a16)
+
