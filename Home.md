@@ -9,3 +9,5 @@ Welcome to the liber-hugo wiki!
 ![Gaelle-Alpha-Square](https://user-images.githubusercontent.com/5419714/230306862-5470df50-be1a-4607-990b-e57c86f08f4e.png)
 ![Adrien-Alpha-Square](https://user-images.githubusercontent.com/5419714/230306877-21e6489f-5ccb-4cfe-8456-e1cb055694d9.png)
 ![picture_me](https://github.com/user-attachments/assets/c76f35c9-ada8-4029-b205-323f5c6fc9e0)
+
+![4](https://github.com/user-attachments/assets/593cd45f-1413-448c-9b00-6c02b585b425)
