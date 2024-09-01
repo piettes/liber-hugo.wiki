@@ -14,3 +14,5 @@ Welcome to the liber-hugo wiki!
 
 ![PHOTO YES TICKET](https://github.com/user-attachments/assets/cc6c436c-3d1c-40a6-b79c-9153f7c09a16)
 
+![PHOTO YES TICKET2](https://github.com/user-attachments/assets/95cff8a1-ad58-48bc-a90d-b7d93a64e986)
+
