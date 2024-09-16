@@ -1,5 +1,3 @@
-
-![Untitled design](https://github.com/user-attachments/assets/889c3b4b-9498-442c-9d9d-34e43d264fc4)
 Welcome to the liber-hugo wiki!
 
 
@@ -19,3 +17,6 @@ Welcome to the liber-hugo wiki!
 ![PHOTO YES TICKET2](https://github.com/user-attachments/assets/95cff8a1-ad58-48bc-a90d-b7d93a64e986)
 
 ![PHOTO YES TICKET(1)](https://github.com/user-attachments/assets/6bef3e8d-59ad-4825-84c9-06c30917f051)
+
+
+![Untitled design(1)](https://github.com/user-attachments/assets/4c3792a7-32dd-4ce2-824a-bbad162071ba)
