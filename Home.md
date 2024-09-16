@@ -1,3 +1,5 @@
+
+![Untitled design](https://github.com/user-attachments/assets/889c3b4b-9498-442c-9d9d-34e43d264fc4)
 Welcome to the liber-hugo wiki!
 
 
