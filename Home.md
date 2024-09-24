@@ -1,6 +1,13 @@
 Welcome to the liber-hugo wiki!
 
-![fig22](https://github.com/user-attachments/assets/5c7559bc-9010-4c63-a2bd-2ad8a1fa2b28)
+
+
+![figggg](https://github.com/user-attachments/assets/0a700b20-6fbd-4061-90e9-397a09514428)
+
+
+
+
+![phone2](https://github.com/user-attachments/assets/a948990c-15be-4f4f-8173-ae8a8a37bf99)
 
 
 ![All](https://github.com/user-attachments/assets/cedc3881-d507-4a72-9f8e-b986e9ae3eb2)
