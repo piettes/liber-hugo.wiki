@@ -1,5 +1,8 @@
 Welcome to the liber-hugo wiki!
 
+![fig22](https://github.com/user-attachments/assets/5c7559bc-9010-4c63-a2bd-2ad8a1fa2b28)
+
+
 ![All](https://github.com/user-attachments/assets/cedc3881-d507-4a72-9f8e-b986e9ae3eb2)
 ![hymne](https://github.com/user-attachments/assets/dc902e97-a137-4cd5-a67c-5c17acbe12ff)
 
