@@ -1,5 +1,7 @@
 Welcome to the liber-hugo wiki!
 
+![All](https://github.com/user-attachments/assets/cedc3881-d507-4a72-9f8e-b986e9ae3eb2)
+![hymne](https://github.com/user-attachments/assets/dc902e97-a137-4cd5-a67c-5c17acbe12ff)
 
 ![jj-alpha-square](https://user-images.githubusercontent.com/5419714/224745610-aafe8348-0844-4d1e-88a7-442276ef1b89.png)
 ![jp-square](https://user-images.githubusercontent.com/5419714/224745620-7a997e2d-70a2-4f30-ad6e-c83513e8b449.png)
